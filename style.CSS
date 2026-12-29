@@ -1,0 +1,84 @@
+about us css file:
+
+/* Basic settings */
+* {
+                           margin: 0;
+                           padding: 0;
+                           box-sizing: border-box;
+}
+
+body {
+                           font-family: Arial, sans-serif;
+                           background-color: FloralWhite;
+                           color: Maroon;
+}
+
+/* Header section */
+header {
+                           text-align: center;
+                           padding: 25px;
+                           background-color: MistyRose;
+}
+
+header h1 {
+                           font-size: 38px;
+                           letter-spacing: 7px;
+                           color: Maroon;
+}
+
+.tagline {
+                           color: RosyBrown;
+                           margin-top: 8px;
+}
+
+/* Navigation bar */
+nav {
+                           background-color: Maroon;
+                           text-align: center;
+                           padding: 17px;
+}
+
+nav a {
+                           color: White;
+                           text-decoration: none;
+                           margin: 0 18px;
+                           font-size: 15px;
+                           font-weight: bold;
+}
+
+nav a:hover {
+                           color: Wheat;
+}
+
+/* About Us content */
+.page-content {
+                           max-width: 950px;
+                           margin: 40px auto;
+                           padding: 35px;
+                           background-color: Seashell;
+                           border-radius: 12px;
+                           box-shadow: 0 4px 12px rgba(70, 30, 30, 0.10);
+}
+
+.page-content h2 {
+                           color: Maroon;
+                           margin-bottom: 20px;
+}
+
+.page-content p,
+.page-content li {
+                           line-height: 1.8;
+                           margin-bottom: 12px;
+}
+
+/* Footer section */
+footer {
+                           background-color: Maroon;
+                           color: White;
+                           text-align: center;
+                           padding: 30px;
+}
+
+footer h2 {
+                           margin-bottom: 12px;
+}
